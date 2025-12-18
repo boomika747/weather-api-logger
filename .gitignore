@@ -4,3 +4,4 @@
 __pycache__/
 venv/
 weather_data.db
+sqlite3.exe
